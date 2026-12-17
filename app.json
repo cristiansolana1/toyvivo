@@ -19,7 +19,7 @@
         "backgroundColor": "#ffffff"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.cristiansolana1.App"
+      "package": "estoybien.goxs.com"
     },
     "web": {
       "favicon": "./assets/favicon.png"
